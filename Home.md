@@ -1,1 +1,1 @@
-Welcome to the UnuglifyJS wiki!
+How can I report issues?
